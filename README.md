@@ -3,21 +3,24 @@
 <p align="center"><strong>Building reliable software across web, mobile and backend.</strong></p>
 <p align="center">Software Engineering &amp; AI background &nbsp; | &nbsp; Peru</p>
 
-### About me
+## About Me
 
 Full Stack Developer with hands-on experience building Android applications, REST APIs, database-driven web systems and production deployments. I enjoy connecting thoughtful interfaces with dependable backend services and exploring AI-enabled software.
 
-### Tech stack
+## 🛠️ Tech Stack
 
-| Area | Technologies |
-| :--- | :--- |
-| Web | ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript) ![PHP](https://img.shields.io/badge/PHP-161b22?style=flat-square&logo=php) ![HTML5](https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5) ![CSS3](https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css) |
-| Mobile | ![Kotlin](https://img.shields.io/badge/Kotlin-161b22?style=flat-square&logo=kotlin) ![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk) ![Android](https://img.shields.io/badge/Android-161b22?style=flat-square&logo=android) |
-| Backend | ![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs) ![REST APIs](https://img.shields.io/badge/REST%20APIs-161b22?style=flat-square) ![MVC](https://img.shields.io/badge/MVC-161b22?style=flat-square) |
-| Data | ![MySQL](https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql) ![MariaDB](https://img.shields.io/badge/MariaDB-161b22?style=flat-square&logo=mariadb) ![SQL Server](https://img.shields.io/badge/SQL%20Server-161b22?style=flat-square) |
-| Infrastructure | ![Nginx](https://img.shields.io/badge/Nginx-161b22?style=flat-square&logo=nginx) ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git) ![VPS](https://img.shields.io/badge/VPS-161b22?style=flat-square) |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,php,html,css,kotlin,java,androidstudio&amp;theme=dark" alt="JavaScript, PHP, HTML, CSS, Kotlin, Java and Android Studio" width="400" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,mysql,nginx,git,github&amp;theme=dark" alt="Node.js, MySQL, Nginx, Git and GitHub" width="284" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original.svg" alt="MariaDB" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" width="48" height="48" />
+</p>
 
-### Contribution activity
+<p align="center"><sub>Web &amp; Mobile Development · REST APIs · MVC · Relational Databases · VPS Deployment</sub></p>
+
+## 📈 Contribution Activity
 
 <p align="center">
   <picture>
@@ -27,7 +30,7 @@ Full Stack Developer with hands-on experience building Android applications, RES
   </picture>
 </p>
 
-### Featured project
+## 🚀 Featured Project
 
 **[Ares Mars Planner](https://github.com/DraXerT-Dev/ares-mars-planner)** — Explore the source code and project documentation.
 
