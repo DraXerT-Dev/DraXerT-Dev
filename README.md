@@ -20,6 +20,17 @@ Full Stack Developer with hands-on experience building Android applications, RES
 
 <p align="center"><sub>Web &amp; Mobile Development · REST APIs · MVC · Relational Databases · VPS Deployment</sub></p>
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <a href="https://github.com/DraXerT-Dev?tab=repositories"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=DraXerT-Dev&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github" alt="GitHub statistics" /></a>
+  <a href="https://github.com/DraXerT-Dev?tab=repositories"><img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DraXerT-Dev&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Most used repository languages" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DraXerT-Dev"><img width="90%" src="https://streak-stats.demolab.com/?user=DraXerT-Dev&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak" /></a>
+</p>
+
 ## 📈 Contribution Activity
 
 <p align="center">
