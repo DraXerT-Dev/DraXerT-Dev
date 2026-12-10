@@ -1,47 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
-  <title id="title">DraXerT-Dev | Jose Inca</title>
-  <desc id="desc">Full Stack Developer. Backend, mobile and AI-oriented development.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="title desc">
+  <title id="title">DraXerT-Dev</title>
+  <desc id="desc">Jose Inca — Full Stack Developer</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#090d12"/>
-      <stop offset="0.58" stop-color="#0d1724"/>
-      <stop offset="1" stop-color="#11263a"/>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090d12"/>
+      <stop offset="0.58" stop-color="#111b26"/>
+      <stop offset="1" stop-color="#0b1c2a"/>
     </linearGradient>
-    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop stop-color="#58a6ff"/>
-      <stop offset="1" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#79c0ff"/>
     </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0H0V28" fill="none" stroke="#58a6ff" stroke-opacity=".055"/>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#58a6ff" stroke-opacity=".06"/>
     </pattern>
   </defs>
 
-  <rect x="1" y="1" width="998" height="248" rx="18" fill="url(#bg)" stroke="#263b50"/>
-  <rect x="2" y="2" width="996" height="246" rx="17" fill="url(#grid)"/>
-  <circle cx="925" cy="-20" r="145" fill="#58a6ff" opacity=".055"/>
-  <circle cx="92" cy="270" r="130" fill="#7dd3fc" opacity=".045"/>
-  <path d="M760 0L1000 240M700 0L940 240M820 0L1000 180" stroke="#58a6ff" stroke-opacity=".035"/>
-  <path d="M0 145L240 250M0 205L140 250" stroke="#7dd3fc" stroke-opacity=".035"/>
+  <rect x="1" y="1" width="998" height="218" rx="18" fill="url(#background)" stroke="#26374a"/>
+  <rect x="2" y="2" width="996" height="216" rx="17" fill="url(#grid)"/>
 
-  <g fill="none" stroke="#58a6ff" stroke-opacity=".28">
-    <path d="M36 42H116M36 42V122"/>
-    <path d="M964 208H884M964 208V128"/>
+  <circle cx="870" cy="-10" r="150" fill="#58a6ff" fill-opacity=".045"/>
+  <circle cx="130" cy="230" r="120" fill="#79c0ff" fill-opacity=".035"/>
+
+  <g fill="none" stroke="#58a6ff" stroke-opacity=".32">
+    <path d="M42 42H116V116"/>
+    <path d="M958 178H884V104"/>
   </g>
   <g fill="#58a6ff">
-    <circle cx="36" cy="42" r="3"/>
-    <circle cx="964" cy="208" r="3"/>
+    <circle cx="42" cy="42" r="3"/>
+    <circle cx="958" cy="178" r="3"/>
   </g>
 
-  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
-    <text x="500" y="58" text-anchor="middle" font-size="12" letter-spacing="5" fill="#82b7ed">FULL STACK DEVELOPER</text>
-    <text x="500" y="119" text-anchor="middle" font-size="58" font-weight="800" fill="#f0f6fc">DraXerT<tspan fill="#58a6ff">-Dev</tspan></text>
-    <text x="500" y="154" text-anchor="middle" font-size="17" letter-spacing="7" fill="#b9c8d6">JOSE INCA</text>
-    <rect x="310" y="177" width="380" height="34" rx="17" fill="#101d2a" stroke="#294760"/>
-    <text x="500" y="199" text-anchor="middle" font-size="13" letter-spacing="2" fill="#9ecbff">WEB · MOBILE · BACKEND · AI</text>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="500" y="76" text-anchor="middle" font-size="15" font-weight="600" letter-spacing="5" fill="#79c0ff">JOSE INCA</text>
+    <text x="500" y="135" text-anchor="middle" font-size="62" font-weight="800" fill="#f0f6fc">DraXerT<tspan fill="url(#accent)">-Dev</tspan></text>
   </g>
 
-  <rect x="326" y="220" width="348" height="3" rx="2" fill="#1b3347"/>
-  <rect x="326" y="220" width="88" height="3" rx="2" fill="url(#blue)">
-    <animate attributeName="x" values="326;586;326" dur="6s" repeatCount="indefinite"/>
-  </rect>
+  <line x1="330" y1="163" x2="670" y2="163" stroke="#26374a" stroke-width="2"/>
+  <rect x="330" y="162" width="340" height="3" rx="1.5" fill="#26374a"/>
+  <rect x="330" y="162" width="112" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <text x="500" y="190" text-anchor="middle"
+        font-family="Inter, Segoe UI, Arial, sans-serif"
+        font-size="12" font-weight="600" letter-spacing="3" fill="#9daec0">
+    FULL STACK · WEB · MOBILE · BACKEND
+  </text>
 </svg>
