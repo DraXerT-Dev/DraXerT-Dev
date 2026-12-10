@@ -18,8 +18,10 @@
 
   <rect x="1" y="1" width="998" height="248" rx="18" fill="url(#bg)" stroke="#263b50"/>
   <rect x="2" y="2" width="996" height="246" rx="17" fill="url(#grid)"/>
-  <circle cx="925" cy="-20" r="145" fill="#58a6ff" opacity=".035"/>
-  <circle cx="92" cy="270" r="130" fill="#7dd3fc" opacity=".03"/>
+  <circle cx="925" cy="-20" r="145" fill="#58a6ff" opacity=".055"/>
+  <circle cx="92" cy="270" r="130" fill="#7dd3fc" opacity=".045"/>
+  <path d="M760 0L1000 240M700 0L940 240M820 0L1000 180" stroke="#58a6ff" stroke-opacity=".035"/>
+  <path d="M0 145L240 250M0 205L140 250" stroke="#7dd3fc" stroke-opacity=".035"/>
 
   <g fill="none" stroke="#58a6ff" stroke-opacity=".28">
     <path d="M36 42H116M36 42V122"/>

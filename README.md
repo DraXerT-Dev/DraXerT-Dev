@@ -1,25 +1,35 @@
 <div align="center">
   <img src="assets/banner.svg" alt="DraXerT-Dev | Jose Inca | Full Stack Developer" width="100%" />
-
-  <h3>Building reliable software across web, mobile and backend.</h3>
-  <p>Software Engineering &amp; AI background · Peru</p>
+  <br/>
+  <b>Building reliable software across web, mobile and backend.</b>
+  <br/>
+  <sub>Full Stack Developer · Software Engineering &amp; AI · Peru</sub>
 </div>
 
 ---
 
 ## About
 
-Full Stack Developer focused on building Android applications, REST APIs, database-driven web systems and production deployments. I enjoy connecting thoughtful interfaces with dependable backend services and exploring AI-enabled software.
+> I build dependable applications, connect useful interfaces with solid backend services and turn ideas into working software.
 
 <table>
   <tr>
-    <td width="33%" align="center"><strong>Web</strong><br/>HTML · CSS · JavaScript · PHP</td>
-    <td width="33%" align="center"><strong>Mobile</strong><br/>Kotlin · Java · Android</td>
-    <td width="34%" align="center"><strong>Backend &amp; Data</strong><br/>REST APIs · Node.js · SQL</td>
+    <td width="33%" align="center">
+      <b>Web</b><br/>
+      <sub>HTML · CSS · JavaScript · PHP</sub>
+    </td>
+    <td width="33%" align="center">
+      <b>Mobile</b><br/>
+      <sub>Kotlin · Java · Android</sub>
+    </td>
+    <td width="34%" align="center">
+      <b>Backend &amp; Data</b><br/>
+      <sub>REST APIs · Node.js · SQL</sub>
+    </td>
   </tr>
 </table>
 
-## Stack
+## Technologies
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js,php,html,css,kotlin,java,androidstudio&amp;theme=dark" height="48" alt="JavaScript, PHP, HTML, CSS, Kotlin, Java and Android Studio" />
@@ -31,20 +41,14 @@ Full Stack Developer focused on building Android applications, REST APIs, databa
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="48" width="48" alt="SQL Server" />
 </div>
 
-## GitHub
+## Development Overview
 
 <div align="center">
   <a href="https://github.com/DraXerT-Dev?tab=repositories">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=DraXerT-Dev&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;icon_color=58a6ff" alt="GitHub statistics" />
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=DraXerT-Dev&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;icon_color=58a6ff" alt="GitHub statistics" />
   </a>
   <a href="https://github.com/DraXerT-Dev?tab=repositories">
-    <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DraXerT-Dev&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9" alt="Most used repository languages" />
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/DraXerT-Dev">
-    <img width="90%" src="https://streak-stats.demolab.com/?user=DraXerT-Dev&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1117&amp;ring=58A6FF&amp;fire=58A6FF&amp;currStreakLabel=58A6FF" alt="GitHub contribution streak" />
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DraXerT-Dev&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9" alt="Most used repository languages" />
   </a>
 </div>
 
@@ -58,10 +62,21 @@ Full Stack Developer focused on building Android applications, REST APIs, databa
   </picture>
 </div>
 
-## Featured Project
+## Selected Work
 
-**[Ares Mars Planner](https://github.com/DraXerT-Dev/ares-mars-planner)** - Explore the source code and project documentation.
+<table>
+  <tr>
+    <td>
+      <h3>Ares Mars Planner</h3>
+      <sub>Martian exploration planning with HiRISE and Curiosity data</sub>
+      <br/><br/>
+      <a href="https://github.com/DraXerT-Dev/ares-mars-planner">View repository →</a>
+    </td>
+  </tr>
+</table>
+
+<br/>
 
 <div align="center">
-  <sub>Build. Learn. Iterate.</sub>
+  <sub><b>Build.</b> Learn. Iterate.</sub>
 </div>
