@@ -8,7 +8,7 @@
 
 **Full Stack Developer** · **Software Engineering &amp; AI** · **Peru**
 
-I build practical web and mobile applications, REST APIs and database-driven systems.  
+I build practical web and mobile applications, REST APIs and database-driven systems.<br/>
 My focus is to create software that is maintainable, reliable and useful.
 
 </div>
