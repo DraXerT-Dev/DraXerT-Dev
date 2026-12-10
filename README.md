@@ -1,74 +1,77 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="DraXerT-Dev | Jose Inca | Full Stack Developer" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg" />
+    <img src="assets/banner.svg" alt="Jose Inca | DraXerT-Dev | Full Stack Developer, Software Engineering &amp; AI" width="100%" />
+  </picture>
+
+  <h3>Building useful software, from interface to infrastructure.</h3>
+  <p>Full Stack Developer based in Peru, working across web, Android and backend systems, with an interest in artificial intelligence and data-driven applications.</p>
+  <p><a href="#featured-project">Selected work</a> · <a href="#technology-stack">Technology stack</a> · <a href="#contribution-activity">Activity</a></p>
 </div>
 
-<br/>
+## Featured project
+
+### [ARES — Martian EVA Survival Planner](https://github.com/DraXerT-Dev/ares-mars-planner)
+
+*NASA Space Apps Challenge 2026 · Interplanetary Survival Guide: Martian Map*
+
+An interactive mission-planning prototype for exploring the Gale crater on Mars. ARES brings together NASA planetary data, terrain visualization, route optimization and experimental resource modeling in a single application.
+
+<a href="https://github.com/DraXerT-Dev/ares-mars-planner">
+  <img src="https://raw.githubusercontent.com/DraXerT-Dev/ares-mars-planner/main/docs/images/ares-planner.png" alt="Actual ARES mission planner interface showing Mars terrain, route planning and mission telemetry" width="100%" />
+</a>
+
+| Engineering area | Implementation |
+| --- | --- |
+| Planetary data | HiRISE elevation and imagery, Curiosity waypoints |
+| Path planning | A* search, TSP optimization and 2-opt heuristics |
+| Visualization | Interactive 2D/3D terrain, elevation profiles and mission telemetry |
+| Application design | React frontend, modular FastAPI backend and Docker deployment |
+| Quality | Automated backend/frontend tests and GitHub Actions CI |
+
+[![ARES CI](https://github.com/DraXerT-Dev/ares-mars-planner/actions/workflows/ci.yml/badge.svg)](https://github.com/DraXerT-Dev/ares-mars-planner/actions/workflows/ci.yml)
+
+**[Explore source code](https://github.com/DraXerT-Dev/ares-mars-planner)** · [Architecture](https://github.com/DraXerT-Dev/ares-mars-planner/blob/main/docs/architecture.md) · [Project overview](https://github.com/DraXerT-Dev/ares-mars-planner/blob/main/README.md)
+
+<sub>Research and educational prototype; not certified for real mission operations.</sub>
+
+## Technology stack
+
+| Area | Technologies |
+| --- | --- |
+| Frontend | JavaScript · React · HTML · CSS · Vite |
+| Backend & APIs | Python · FastAPI · Node.js · PHP |
+| Mobile | Kotlin · Java · Android Studio |
+| Data & scientific computing | SQL · MySQL · MariaDB · SQL Server · NumPy · OpenCV |
+| Engineering & deployment | Git · GitHub Actions · Docker · Nginx · Pytest |
 
 <div align="center">
-
-**Full Stack Developer** · **Software Engineering &amp; AI** · **Peru**
-
-I build practical web and mobile applications, REST APIs and database-driven systems.<br/>
-My focus is to create software that is maintainable, reliable and useful.
-
+  <img src="https://skillicons.dev/icons?i=js,react,html,css,vite,py,fastapi,nodejs,php&amp;theme=dark" alt="JavaScript, React, HTML, CSS, Vite, Python, FastAPI, Node.js and PHP" height="42" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,mysql,git,github,githubactions,docker,nginx&amp;theme=dark" alt="Kotlin, Java, Android Studio, MySQL, Git, GitHub, GitHub Actions, Docker and Nginx" height="42" />
 </div>
 
-<br/>
+## Engineering focus
 
-## Focus
+- **Full stack development:** responsive interfaces, REST APIs and database-backed applications.
+- **Software quality:** modular architecture, readable code, documentation and automated testing.
+- **Intelligent systems:** learning AI, algorithmic problem solving and data-driven visualization.
 
-| Web Development | Mobile Development | Backend &amp; Data |
-|:---:|:---:|:---:|
-| HTML · CSS · JavaScript | Kotlin · Java · Android | REST APIs · Node.js |
-| PHP · Responsive UI | Application architecture | SQL · MariaDB · SQL Server |
-
----
-
-## Technologies
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=js,php,html,css,kotlin,java,androidstudio&amp;theme=dark" height="52" alt="JavaScript, PHP, HTML, CSS, Kotlin, Java and Android Studio" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,mysql,nginx,git,github&amp;theme=dark" height="52" alt="Node.js, MySQL, Nginx, Git and GitHub" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original.svg" height="52" width="52" alt="MariaDB" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="52" width="52" alt="SQL Server" />
-</div>
-
----
-
-## Activity
+## Contribution activity
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DraXerT-Dev/DraXerT-Dev/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DraXerT-Dev/DraXerT-Dev/output/github-snake.svg" />
-    <img alt="GitHub contribution activity" src="https://raw.githubusercontent.com/DraXerT-Dev/DraXerT-Dev/output/github-snake.svg" />
+    <img alt="Animated GitHub contribution calendar" src="https://raw.githubusercontent.com/DraXerT-Dev/DraXerT-Dev/output/github-snake.svg" width="100%" />
   </picture>
+  <p><sub>Generated daily from GitHub contribution activity by <a href="https://github.com/DraXerT-Dev/DraXerT-Dev/actions/workflows/snake.yml">GitHub Actions</a>.</sub></p>
 </div>
 
 ---
 
-## Selected Work
-
-<table>
-  <tr>
-    <td align="center" width="100%">
-      <h3>Ares Mars Planner</h3>
-      <sub>Martian exploration planning with HiRISE and Curiosity data</sub>
-      <br/><br/>
-      <a href="https://github.com/DraXerT-Dev/ares-mars-planner">Explore repository →</a>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
 <div align="center">
-  <sub>Build with purpose. Learn continuously. Improve every iteration.</sub>
+  <a href="https://github.com/DraXerT-Dev?tab=repositories">Public repositories</a> · <a href="https://github.com/DraXerT-Dev?tab=overview">GitHub profile</a>
+  <p><sub>Build with purpose. Learn continuously. Improve every iteration.</sub></p>
 </div>
