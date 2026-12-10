@@ -10,21 +10,25 @@
 
 ## About
 
-> I build dependable applications, connect useful interfaces with solid backend services and turn ideas into working software.
+<div align="center">
+  <sub><b>I design practical interfaces.</b> I build dependable APIs and applications across web and mobile.</sub>
+</div>
+
+<br/>
 
 <table>
   <tr>
     <td width="33%" align="center">
       <b>Web</b><br/>
-      <sub>HTML · CSS · JavaScript · PHP</sub>
+      <sub>HTML · CSS · JavaScript<br/>PHP</sub>
     </td>
     <td width="33%" align="center">
       <b>Mobile</b><br/>
-      <sub>Kotlin · Java · Android</sub>
+      <sub>Kotlin · Java<br/>Android</sub>
     </td>
     <td width="34%" align="center">
       <b>Backend &amp; Data</b><br/>
-      <sub>REST APIs · Node.js · SQL</sub>
+      <sub>REST APIs · Node.js<br/>SQL · VPS</sub>
     </td>
   </tr>
 </table>
@@ -39,17 +43,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original.svg" height="48" width="48" alt="MariaDB" />
   &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="48" width="48" alt="SQL Server" />
-</div>
-
-## Development Overview
-
-<div align="center">
-  <a href="https://github.com/DraXerT-Dev?tab=repositories">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=DraXerT-Dev&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;icon_color=58a6ff" alt="GitHub statistics" />
-  </a>
-  <a href="https://github.com/DraXerT-Dev?tab=repositories">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DraXerT-Dev&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9" alt="Most used repository languages" />
-  </a>
 </div>
 
 ## Contribution Activity
