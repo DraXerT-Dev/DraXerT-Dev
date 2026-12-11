@@ -1,48 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="title desc">
-  <title id="title">DraXerT-Dev</title>
-  <desc id="desc">Jose Inca — Full Stack Developer</desc>
-  <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#090d12"/>
-      <stop offset="0.58" stop-color="#111b26"/>
-      <stop offset="1" stop-color="#0b1c2a"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#58a6ff"/>
-      <stop offset="1" stop-color="#79c0ff"/>
-    </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#58a6ff" stroke-opacity=".06"/>
-    </pattern>
-  </defs>
-
-  <rect x="1" y="1" width="998" height="218" rx="18" fill="url(#background)" stroke="#26374a"/>
-  <rect x="2" y="2" width="996" height="216" rx="17" fill="url(#grid)"/>
-
-  <circle cx="870" cy="-10" r="150" fill="#58a6ff" fill-opacity=".045"/>
-  <circle cx="130" cy="230" r="120" fill="#79c0ff" fill-opacity=".035"/>
-
-  <g fill="none" stroke="#58a6ff" stroke-opacity=".32">
-    <path d="M42 42H116V116"/>
-    <path d="M958 178H884V104"/>
-  </g>
-  <g fill="#58a6ff">
-    <circle cx="42" cy="42" r="3"/>
-    <circle cx="958" cy="178" r="3"/>
-  </g>
-
-  <g font-family="Inter, Segoe UI, Arial, sans-serif">
-    <text x="500" y="76" text-anchor="middle" font-size="15" font-weight="600" letter-spacing="5" fill="#79c0ff">JOSE INCA</text>
-    <text x="500" y="135" text-anchor="middle" font-size="62" font-weight="800" fill="#f0f6fc">DraXerT<tspan fill="url(#accent)">-Dev</tspan></text>
-  </g>
-
-  <line x1="330" y1="163" x2="670" y2="163" stroke="#26374a" stroke-width="2"/>
-  <rect x="330" y="162" width="340" height="3" rx="1.5" fill="#26374a"/>
-  <rect x="330" y="162" width="112" height="3" rx="1.5" fill="url(#accent)"/>
-
-  <text x="500" y="190" text-anchor="middle"
-        font-family="Inter, Segoe UI, Arial, sans-serif"
-        font-size="12" font-weight="600" letter-spacing="3" fill="#9daec0">
-    FULL STACK · WEB · MOBILE · BACKEND
-  </text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
+<title id="title">DraXerT-Dev | Jose Inca</title><desc id="desc">Full Stack Developer. Backend, mobile and AI-oriented development.</desc>
+<defs><linearGradient id="bg"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#13263a"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#58a6ff" opacity=".08"/></pattern><linearGradient id="accent"><stop stop-color="#58a6ff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient><style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style></defs>
+<rect x="1" y="1" width="998" height="248" rx="17" fill="url(#bg)" stroke="#304b63"/><rect x="2" y="2" width="996" height="246" rx="16" fill="url(#grid)"/>
+<g fill="none" stroke="#58a6ff" opacity=".35"><path d="M24 33H85V18H180M24 218H93V233H245M976 33H917V18H820M976 218H917V233H820"/><circle cx="180" cy="18" r="3"/><circle cx="245" cy="233" r="3"/><circle cx="820" cy="18" r="3"/><circle cx="820" cy="233" r="3"/></g>
+<g font-family="ui-monospace, Consolas, monospace" text-anchor="middle"><text x="500" y="47" font-size="12" letter-spacing="4" fill="#8bbcf0">SOFTWARE ENGINEERING / DEV PROFILE</text><text x="500" y="110" font-size="49" font-weight="700" fill="#e6edf3">DraXerT<tspan fill="#58a6ff">-Dev</tspan></text><text x="500" y="143" font-size="20" letter-spacing="4" fill="#d4e3f0">JOSE INCA</text><text x="500" y="181" font-size="16" fill="#9ecbff">Full Stack Developer</text><text x="500" y="211" font-size="12" letter-spacing="2" fill="#a1b2c5">BACKEND / MOBILE / AI</text></g>
+<g transform="translate(115 125)" fill="none"><circle r="61" stroke="#244a70"/><circle r="48" stroke="#34668d" stroke-dasharray="5 7"/><circle r="34" stroke="#58a6ff" opacity=".4"/><path d="M-12 -12L-24 0L-12 12M12 -12L24 0L12 12M4 -17L-4 17" stroke="#8cc9ff" stroke-width="3"/><circle class="motion" cx="61" r="4" fill="#22d3ee"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/></circle></g>
+<g transform="translate(885 125)" fill="none"><circle r="61" stroke="#244a70"/><circle r="48" stroke="#34668d" stroke-dasharray="5 7"/><path d="M-26 -10L0 -26L26 -10L0 6ZM-26 1L0 17L26 1M-26 12L0 28L26 12" stroke="#8cc9ff" stroke-width="2"/><circle class="motion" cx="61" r="4" fill="#58a6ff"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="9s" repeatCount="indefinite"/></circle></g>
+<rect x="330" y="157" width="340" height="2" rx="1" fill="#243b52"/><rect class="motion" x="330" y="157" width="70" height="2" rx="1" fill="url(#accent)"><animate attributeName="x" values="330;600;330" dur="5s" repeatCount="indefinite"/></rect></svg>

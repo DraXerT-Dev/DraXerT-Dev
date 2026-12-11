@@ -1,74 +1,50 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="DraXerT-Dev | Jose Inca | Full Stack Developer" width="100%" />
-</div>
+<p align="center"><img src="assets/banner.svg" alt="DraXerT-Dev | Jose Inca | Full Stack Developer" width="100%" /></p>
 
-<br/>
+<p align="center"><strong>Building reliable software across web, mobile and backend.</strong></p>
+<p align="center">Software Engineering &amp; AI background &nbsp; | &nbsp; Peru</p>
 
-<div align="center">
+## About Me
 
-**Full Stack Developer** · **Software Engineering &amp; AI** · **Peru**
+Full Stack Developer with hands-on experience building Android applications, REST APIs, database-driven web systems and production deployments. I enjoy connecting thoughtful interfaces with dependable backend services and exploring AI-enabled software.
 
-I build practical web and mobile applications, REST APIs and database-driven systems.<br/>
-My focus is to create software that is maintainable, reliable and useful.
+## 🛠️ Tech Stack
 
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,php,html,css,kotlin,java,androidstudio&amp;theme=dark" alt="JavaScript, PHP, HTML, CSS, Kotlin, Java and Android Studio" width="400" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,mysql,nginx,git,github&amp;theme=dark" alt="Node.js, MySQL, Nginx, Git and GitHub" width="284" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original.svg" alt="MariaDB" width="48" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" width="48" height="48" />
+</p>
 
-<br/>
+<p align="center"><sub>Web &amp; Mobile Development · REST APIs · MVC · Relational Databases · VPS Deployment</sub></p>
 
-## Focus
+## 📊 GitHub Stats
 
-| Web Development | Mobile Development | Backend &amp; Data |
-|:---:|:---:|:---:|
-| HTML · CSS · JavaScript | Kotlin · Java · Android | REST APIs · Node.js |
-| PHP · Responsive UI | Application architecture | SQL · MariaDB · SQL Server |
+<p align="center">
+  <a href="https://github.com/DraXerT-Dev?tab=repositories"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=DraXerT-Dev&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github" alt="GitHub statistics" /></a>
+  <a href="https://github.com/DraXerT-Dev?tab=repositories"><img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DraXerT-Dev&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Most used repository languages" /></a>
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/DraXerT-Dev"><img width="90%" src="https://streak-stats.demolab.com/?user=DraXerT-Dev&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak" /></a>
+</p>
 
-## Technologies
+## 📈 Contribution Activity
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=js,php,html,css,kotlin,java,androidstudio&amp;theme=dark" height="52" alt="JavaScript, PHP, HTML, CSS, Kotlin, Java and Android Studio" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,mysql,nginx,git,github&amp;theme=dark" height="52" alt="Node.js, MySQL, Nginx, Git and GitHub" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original.svg" height="52" width="52" alt="MariaDB" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="52" width="52" alt="SQL Server" />
-</div>
-
----
-
-## Activity
-
-<div align="center">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DraXerT-Dev/DraXerT-Dev/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DraXerT-Dev/DraXerT-Dev/output/github-snake.svg" />
-    <img alt="GitHub contribution activity" src="https://raw.githubusercontent.com/DraXerT-Dev/DraXerT-Dev/output/github-snake.svg" />
+    <img alt="Animated snake based on my GitHub contributions" src="https://raw.githubusercontent.com/DraXerT-Dev/DraXerT-Dev/output/github-snake.svg" />
   </picture>
-</div>
+</p>
+
+## 🚀 Featured Project
+
+**[Ares Mars Planner](https://github.com/DraXerT-Dev/ares-mars-planner)** — Explore the source code and project documentation.
 
 ---
 
-## Selected Work
-
-<table>
-  <tr>
-    <td align="center" width="100%">
-      <h3>Ares Mars Planner</h3>
-      <sub>Martian exploration planning with HiRISE and Curiosity data</sub>
-      <br/><br/>
-      <a href="https://github.com/DraXerT-Dev/ares-mars-planner">Explore repository →</a>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<div align="center">
-  <sub>Build with purpose. Learn continuously. Improve every iteration.</sub>
-</div>
+<p align="center"><sub>Build. Learn. Iterate.</sub></p>
